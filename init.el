@@ -446,7 +446,7 @@
     (define-key typescript-ts-mode-map (kbd "C-c a i r") 'ts-send-region)
     (define-key typescript-ts-mode-map (kbd "C-c a i m") 'ts-send-region-and-go)
     (define-key typescript-ts-mode-map (kbd "C-c a i b") 'ts-send-buffer-and-go)
-p    (define-key typescript-ts-mode-map (kbd "C-c a f b") 'prettier-js-prettify)
+    (define-key typescript-ts-mode-map (kbd "C-c a f b") 'prettier-js-prettify)
     (define-key typescript-ts-mode-map (kbd "C-c a f r") 'prettier-js-prettify-region)
   )
 )
